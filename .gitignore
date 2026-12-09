@@ -1,0 +1,24 @@
+# Local test configuration (contains device serials and BMC credentials)
+aging/conf.json
+
+# Generated test results and logs
+aging/results/
+aging/output/
+**/fio.log
+**/temperature.csv
+**/system_power*.csv
+**/system_power_raw.log
+**/sys_power.log
+**/controller.log
+**/ssd_endurance_*.log
+**/result
+**/.fio_done
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+

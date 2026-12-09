@@ -1,0 +1,154 @@
+{
+  "devices": [
+    {
+      "DEVICE_PATH": "/dev/nvme1n1",
+      "SLOT": "Bay-01",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_01",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme2n1",
+      "SLOT": "Bay-02",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_02",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme3n1",
+      "SLOT": "Bay-03",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_03",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme4n1",
+      "SLOT": "Bay-04",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_04",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme5n1",
+      "SLOT": "Bay-05",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_05",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme6n1",
+      "SLOT": "Bay-06",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_06",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme7n1",
+      "SLOT": "Bay-07",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_07",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme8n1",
+      "SLOT": "Bay-08",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_08",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme9n1",
+      "SLOT": "Bay-09",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_09",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme10n1",
+      "SLOT": "Bay-10",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_10",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme11n1",
+      "SLOT": "Bay-11",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_11",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme12n1",
+      "SLOT": "Bay-12",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_12",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme13n1",
+      "SLOT": "Bay-13",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_13",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme14n1",
+      "SLOT": "Bay-14",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_14",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme15n1",
+      "SLOT": "Bay-15",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_15",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme16n1",
+      "SLOT": "Bay-16",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_16",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme17n1",
+      "SLOT": "Bay-17",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_17",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme18n1",
+      "SLOT": "Bay-18",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_18",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme19n1",
+      "SLOT": "Bay-19",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_19",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme20n1",
+      "SLOT": "Bay-20",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_20",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme21n1",
+      "SLOT": "Bay-21",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_21",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme22n1",
+      "SLOT": "Bay-22",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_22",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme23n1",
+      "SLOT": "Bay-23",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_23",
+      "PROTOCOL": "NVME"
+    },
+    {
+      "DEVICE_PATH": "/dev/nvme24n1",
+      "SLOT": "Bay-24",
+      "EXPECTED_SERIAL": "REPLACE_WITH_SERIAL_BAY_24",
+      "PROTOCOL": "NVME"
+    }
+  ],
+  "bmc": {
+    "HOST": "192.168.1.50",
+    "INTERFACE": "lanplus",
+    "USERNAME": "REPLACE_WITH_BMC_USERNAME",
+    "PASSWORD": "REPLACE_WITH_BMC_PASSWORD"
+  }
+}
